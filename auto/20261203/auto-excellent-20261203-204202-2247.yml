@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:42:02
+environment: development
+
+service:
+  name: jthszlxo
+  port: 3088
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 17
+  quality: excellent
