@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:34:40
+environment: production
+
+service:
+  name: zxqudkho
+  port: 3472
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 55
+  quality: standard
