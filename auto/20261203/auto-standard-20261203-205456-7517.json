@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T20:54:57",
+                     "branch":  "feature/add-utils-9609",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  926,
+                 "type":  "metric",
+                 "payload":  "SWtshRdqVugAcCrTOpyYiFwDnPZfbJMG",
+                 "priority":  1,
+                 "status":  "inactive"
+             }
+}
