@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T00:30:01",
+                     "branch":  "feature/add-config-1956",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  1367,
+                 "type":  "metric",
+                 "payload":  "uBwqfrgROsKtLPhoTSenMWxjzkcUavHF",
+                 "priority":  4
+             }
+}
