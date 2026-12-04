@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:42:19
+environment: production
+
+service:
+  name: oxhjmisz
+  port: 3372
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 48
+  quality: buggy
