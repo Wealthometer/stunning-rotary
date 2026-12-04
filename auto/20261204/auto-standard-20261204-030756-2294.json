@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:07:57",
+                     "branch":  "hotfix/add-config-9775",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  4884,
+                 "type":  "user",
+                 "payload":  "ewZILFXgVbhDvfMJdBKocRlmQaUpTECs",
+                 "priority":  3,
+                 "status":  "inactive"
+             }
+}
