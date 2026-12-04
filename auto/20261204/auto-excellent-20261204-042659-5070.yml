@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:26:59
+environment: staging
+
+service:
+  name: qctfriuk
+  port: 3733
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 14
+  quality: excellent
