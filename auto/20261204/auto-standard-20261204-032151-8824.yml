@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:21:53
+environment: staging
+
+service:
+  name: vaxijyfb
+  port: 3720
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 28
+  quality: standard
