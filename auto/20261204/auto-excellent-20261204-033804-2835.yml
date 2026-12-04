@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:38:05
+environment: development
+
+service:
+  name: gyjnmuae
+  port: 3703
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 58
+  quality: excellent
